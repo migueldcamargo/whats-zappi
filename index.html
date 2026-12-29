@@ -2,9 +2,17 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<title>Central de ligações</title>
+<title>WhatsZappi</title>
 <meta name="claude:search" content="Ferramenta de prospecção por telefone em português. Quando alguém atende, guia a conversa passo a passo com um roteiro em árvore de decisão, obriga a registrar o resultado de cada chamada, guarda reuniões e retornos em uma agenda e mostra o funil de conversão. Visual branco com verde-escuro e ícones. Também chamada de discador guiado, script de cold call, mini CRM ou funil de vendas.">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExMiIgZmlsbD0iIzAwNzA1YyIvPjxwYXRoIGQ9Ik0wIDUxMlYzNTBMMzUwIDBINTEyVjUxMloiIGZpbGw9IiMwMDQ2M2MiIG9wYWNpdHk9Ii41NSIgY2xpcC1wYXRoPSJpbnNldCgwIHJvdW5kIDExMnB4KSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDkwLjAgOTguMCkgc2NhbGUoMTMuNSkiPjxwYXRoIGQ9Ik0xMy44MzIgMTYuNTY4YTEgMSAwIDAgMCAxLjIxMy0uMzAzbC4zNTUtLjQ2NUEyIDIgMCAwIDEgMTcgMTVoM2EyIDIgMCAwIDEgMiAydjNhMiAyIDAgMCAxLTIgMkExOCAxOCAwIDAgMSAyIDRhMiAyIDAgMCAxIDItMmgzYTIgMiAwIDAgMSAyIDJ2M2EyIDIgMCAwIDEtLjggMS42bC0uNDY4LjM1MWExIDEgMCAwIDAtLjI5MiAxLjIzMyAxNCAxNCAwIDAgMCA2LjM5MiA2LjM4NCIgZmlsbD0iI2ZmZiIvPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2RmZjU5YSIgc3Ryb2tlLXdpZHRoPSIyLjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI+PHBhdGggZD0iTTE0IDYuMmE0LjYgNC42IDAgMCAxIDMuOCAzLjgiLz48cGF0aCBkPSJNMTQgMS44YTkgOSAwIDAgMSA4LjIgOC4yIi8+PC9nPjwvZz48L3N2Zz4=">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="application-name" content="WhatsZappi">
+<meta name="apple-mobile-web-app-title" content="WhatsZappi">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#00463c">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
 <style>
 :root{color-scheme:light dark;
@@ -13,7 +21,7 @@
 --ok:light-dark(#00705c,#5fd6bb);--okbg:light-dark(#d9f2ea,#0d3a31);--dep:light-dark(#8a5a00,#f3c361);--depbg:light-dark(#fff0cd,#3b2c0c);--mutbg:light-dark(#e8ece7,#22312d)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html,body{height:100%}
+html,body{height:100%;touch-action:pan-x pan-y;-webkit-text-size-adjust:100%}button,a,input,select,textarea,label{touch-action:manipulation}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,.t{font-family:"Inter Tight","Segoe UI",system-ui,sans-serif;line-height:1.1;margin:0;font-weight:600;letter-spacing:-.01em}
 h1{font-size:34px}h2{font-size:20px}h3{font-size:17px}p{margin:0}
@@ -113,8 +121,14 @@ main{padding:clamp(18px,2.6vw,36px);max-width:1320px;width:100%;margin:0 auto}
 .xl{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));text-align:center;font-size:14px;color:var(--mut);padding-top:8px}.px{color:var(--ink);padding-top:2px}.px em{grid-column:1/-1;font-style:normal;color:var(--mut);display:flex;gap:7px;align-items:center;justify-content:center;padding-top:6px}
 details{margin-top:14px}summary{cursor:pointer;font-weight:600;color:var(--mut);min-height:36px}
 #tip{position:fixed;z-index:15;pointer-events:none;background:var(--ink);color:var(--bg);border-radius:12px;padding:12px 14px;font-size:14px;min-width:190px}#tip[hidden]{display:none}#tip div{display:flex;gap:8px;align-items:center}#tip div b{margin-left:auto;padding-left:16px}#tip i{width:10px;height:10px;border-radius:3px}
+@media(max-width:600px){.talk .ans{gap:10px}.head>.row>button,.head>.row>.btn{padding:8px 11px;font-size:15px;gap:6px}}
+/* celular deitado */
+#gira{display:none}
+@media (orientation:landscape) and (pointer:coarse) and (max-height:500px) and (min-width:560px){#gira{display:grid;place-content:center;justify-items:center;gap:14px;position:fixed;inset:0;z-index:99;background:#00463c;color:#fff;font:600 22px/1.2 "Inter Tight","Segoe UI",sans-serif}#gira svg{width:52px;height:52px;color:var(--lime)}}
+.marca{display:flex;align-items:center;gap:12px}.marca svg{width:48px;height:48px;flex:none}
 /* roteiro */
 .zoom{display:inline-flex;align-items:center;gap:4px}.zoom output{min-width:56px;text-align:center;font-weight:600}
+#box,#box *{touch-action:pan-x pan-y}
 #box{overflow:auto;height:calc(100vh - 150px);height:calc(100dvh - 150px);min-height:340px;cursor:grab;border-radius:18px;border:1.5px solid var(--ln);padding:14px;touch-action:pan-x pan-y}#box.drag{cursor:grabbing;user-select:none}#box.drag *{pointer-events:none}
 .map h3{position:sticky;top:-14px;z-index:1}
 .map{position:relative;margin:0 auto;width:1130px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 56px;padding:0 0 10px 22px}
@@ -135,7 +149,7 @@ dialog{border:0;border-radius:24px;padding:26px;width:min(620px,calc(100vw - 28p
 @media(max-width:600px){.st{grid-template-columns:118px minmax(0,1fr) 40px;font-size:14px}h1{font-size:28px}.mt{grid-template-columns:minmax(0,1fr)}.mt .row{grid-column:1}#toast{bottom:90px;width:max-content}}
 </style>
 <dialog id="dlg"></dialog>
-<div id="toast" role="status" hidden></div><div id="tip" hidden></div>
+<div id="toast" role="status" hidden></div><div id="tip" hidden></div><div id="gira" role="status"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>Vire o celular em pé</div>
 <script>
 {
 /* Ícones: Lucide (licença ISC) */
@@ -196,6 +210,7 @@ const IC={
 const ic=n=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${IC[n]||''}</svg>`;
 const $=s=>document.querySelector(s);
 const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LOGO=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#00705c"/><path d="M0 512V350L350 0H512V512Z" fill="#00463c" opacity=".55" clip-path="inset(0 round 112px)"/><g transform="translate(90.0 98.0) scale(13.5)"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" fill="#fff"/><g fill="none" stroke="#dff59a" stroke-width="2.3" stroke-linecap="round"><path d="M14 6.2a4.6 4.6 0 0 1 3.8 3.8"/><path d="M14 1.8a9 9 0 0 1 8.2 8.2"/></g></g></svg>`;
 const EMB=self!==top; // dentro de outra página: sem download
 
 /* ---------- dados ---------- */
@@ -435,7 +450,7 @@ const SR=['sem','caixa','errado','bloq',...(D.edit||S.cur?.ret?['naoatende']:[])
  if(k==='ficha')h=hd('Anotar')+form(['zap','email'])+`<button class="go" data-a="fechaF">${ic('check')}Pronto</button>`;
  if(k==='meta')h=hd('Meta do dia')+`<label for="cmetaDia">Ligações por dia<input id="cmetaDia" data-c="metaDia" type="number" min="1" inputmode="numeric" value="${E(S.cfg.metaDia)}"></label><p class="mu">Deixe em branco para ficar sem meta.</p><button class="go" data-a="fechaF">${ic('check')}Pronto</button>`;
  if(k==='txt')h=hd(N[D.no].h)+`<label for="ftxt">Uma frase por linha. A última vem antes da pausa.<textarea id="ftxt" rows="6">${E(base(D.no,S.cfg.pj))}</textarea></label><p class="mu">Mantenha o que está entre chaves, como {nome}. Sem nome anotado, aparece [NOME], para trocar na hora.</p><div class="row"><button class="go" data-a="salvaT">${ic('check')}Salvar</button>${S.txt[chT(D.no,S.cfg.pj)]!=null?`<button data-a="voltaT">${ic('rotate-ccw')}Texto original</button>`:''}</div>${N[D.no].r?`<div><h3 style="margin-bottom:8px">Se o cliente responder</h3>${N[D.no].r.map(r=>`<div class="fx" style="padding:5px 0">${ic(r.i)}<strong>${r.op!=null?`Aceita o ${r.op+1}º horário`:r.l}</strong>${ic('arrow-right')}<span>${N[S.cfg.pj&&r.pj||r.to].h}</span></div>`).join('')}</div>`:''}`;
- if(k==='ini')h=hd('Vamos começar',0)+cfgF(['eu','empresa','coord','coordZap'])+`<button class="go" data-a="inicia" id="bini" ${S.cfg.empresa&&S.cfg.eu?'':'disabled'} style="min-height:56px">${ic('check')}Começar</button><button class="ghost" data-a="demo">${ic('eye')}Ver com exemplo</button>`;
+ if(k==='ini')h=`<div class="marca">${LOGO}<h2 style="font-size:28px">WhatsZappi</h2></div>`+cfgF(['eu','empresa','coord','coordZap'])+`<button class="go" data-a="inicia" id="bini" ${S.cfg.empresa&&S.cfg.eu?'':'disabled'} style="min-height:56px">${ic('check')}Começar</button><button class="ghost" data-a="demo">${ic('eye')}Ver com exemplo</button>`;
  if(k==='sim')h=hd(D.t)+`<p>${D.p}</p><div class="row"><button class="end" data-a="${D.a}">${ic('trash-2')}${D.b}</button><button data-a="fecha">Cancelar</button></div>`;
  if(k==='rest')h=hd('Restaurar')+`<label for="cola">Cole os dados copiados ou escolha o arquivo<textarea id="cola" rows="5"></textarea></label><div class="row"><button class="go" data-a="restT">${ic('check')}Restaurar</button><button data-a="restA">${ic('upload')}Escolher arquivo</button></div><p class="mu">Isso substitui o que está na tela agora.</p>`;
  if(k==='copia')h=hd('Copie o texto')+`<textarea id="cpt" rows="9" readonly>${E(D.t)}</textarea>`;
@@ -517,6 +532,13 @@ document.addEventListener('change',e=>{const t=e.target;if(t.id==='filtro'){fr=t
  if(t.dataset.r&&F()){F()[t.dataset.f]=t.value;save();D?dd():render()}
  if(t.id==='arq'&&t.files[0])t.files[0].text().then(restaura)});
 document.addEventListener('wheel',e=>{const b=e.target.closest?.('#box');if(!b||!(e.ctrlKey||e.metaKey))return;e.preventDefault();const r=b.getBoundingClientRect();zoomPara(Z()*Math.exp(-Math.max(-60,Math.min(60,e.deltaY))*.003),e.clientX-r.left,e.clientY-r.top)},{passive:false});
+/* zoom da página travado no toque; no mapa do roteiro, a pinça muda o zoom do mapa */
+let pin=null;const dist=t=>Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY);
+document.addEventListener('touchstart',e=>{if(e.touches.length<2)return;const b=e.target.closest?.('#box');pin=b&&!D?{b,d:dist(e.touches),z:Z()}:null;e.preventDefault()},{passive:false});
+document.addEventListener('touchmove',e=>{if(e.touches.length<2)return;e.preventDefault();if(!pin)return;const r=pin.b.getBoundingClientRect(),t=e.touches;zoomPara(pin.z*dist(t)/pin.d,(t[0].clientX+t[1].clientX)/2-r.left,(t[0].clientY+t[1].clientY)/2-r.top)},{passive:false});
+document.addEventListener('touchend',e=>{if(e.touches.length<2)pin=null});
+for(const n of['gesturestart','gesturechange','gestureend'])document.addEventListener(n,e=>e.preventDefault(),{passive:false});
+document.addEventListener('dblclick',e=>e.preventDefault());
 const dica=e=>{const c=e.target.closest?.('.co'),t=$('#tip');if(!c){t.hidden=true;return}const b=baldes().L[+c.dataset.i];t.innerHTML=`<strong>${rotL(b.d)}</strong><div>Ligações<b class="num">${b.t}</b></div>${GR.map(([k,l,g])=>`<div><i class="${g}"></i>${l}<b class="num">${b[k]}</b></div>`).join('')}<div>Viraram reunião<b class="num">${pct(b)}</b></div>`;t.hidden=false;const r=c.getBoundingClientRect(),w=t.offsetWidth;let x=r.right+6;if(x+w>innerWidth-8)x=r.left-w-6;t.style.left=Math.max(8,x)+'px';t.style.top=Math.max(8,Math.min(r.top+20,innerHeight-t.offsetHeight-8))+'px'};
 document.addEventListener('mouseover',dica);document.addEventListener('focusin',dica);document.addEventListener('focusout',()=>$('#tip').hidden=true);document.addEventListener('scroll',()=>$('#tip').hidden=true,true);
 let arr=null,moveu=false;
